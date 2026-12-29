@@ -1,61 +1,27 @@
-# Roy Nativ
+### I build AI products, and the infrastructure behind them
 
-**AI Infrastructure Architect**
+<br>
 
-Building production AI systems for enterprises — from RAG to secure enclaves.
+<a href="https://github.com/RoyNativ-AI/unshout"><img src="https://raw.githubusercontent.com/RoyNativ-AI/unshout/main/docs/before-after.gif" alt="Unshout: three screens before and after. The crowded screens become calm and simple." width="100%"></a>
 
----
+**[Unshout](https://github.com/RoyNativ-AI/unshout)** is open source. It teaches your coding agent to build interfaces that look designed, not generated: 42 rules, ready parts, and a checker that opens the page in a real browser.
 
-### Impact
+```
+/plugin install unshout --marketplace RoyNativ-AI/unshout
+```
 
-- **100+ businesses** helped implement AI in their operations
-- **30-40% workforce optimization** achieved within 3 months
-- **100+ AI agents** orchestrated daily as my core team
-- **3 production SaaS products** with paying customers
+<br>
 
-### Expertise
+#### Also building
 
-**AI Architecture**
-- Multi-agent workflows & orchestration
-- RAG systems (retrieval, chunking, embeddings)
-- Pre-training & post-training pipelines
-- LLM fine-tuning & optimization
+**[Agentim AI](https://agentim.ai)** &nbsp; AI agents for WhatsApp and websites, no code needed<br>
+**[Viewbot](https://viewbot.dev)** &nbsp; One inbox for every customer conversation<br>
+**[KeyWatch](https://roynativ-ai.github.io/keywatch/)** &nbsp; A live tracker of exposed API keys
 
-**Enterprise Infrastructure**
-- Confidential Computing (TEE/Secure Enclaves)
-- Zero-trust AI — data never leaves secure environment
-- AI stack integration with existing workflows
-- Production-grade observability & cost optimization
+#### What I work on
 
-### Production SaaS Products
+Multi-agent systems, retrieval, fine-tuning, and confidential computing for companies whose data cannot leave their environment.
 
-| Product | Description |
-|---------|-------------|
-| [Officely.ai](https://officely.ai) | AI-powered team collaboration platform |
-| [Viewbot.dev](https://viewbot.dev) | Omni-channel AI customer engagement |
-| [Agentim.ai](https://agentim.ai) | AI ticket classification for Zendesk |
-| [Maili2u.com](https://app.maili2u.com) | Hide My Email — disposable email aliases |
+<br>
 
-### Published Packages
-
-| Package | Downloads |
-|---------|-----------|
-| [@slack-ai/cli](https://www.npmjs.com/package/@slack-ai/cli) | AI summaries of Slack channels |
-| [clone-team](https://www.npmjs.com/package/clone-team) | Generate AI personas from conversations |
-| [@easyai/cli](https://www.npmjs.com/package/@easyai/cli) | AI development CLI & dashboard |
-
-### Open Source Tools
-
-| Project | Description |
-|---------|-------------|
-| [KeyWatch](https://roynativ-ai.github.io/keywatch/) | Live tracker of exposed API keys — 39K+ findings, $5.7K in vulnerable accounts |
-| [vllm-tracker](https://github.com/RoyNativ-AI/vllm-tracker) | Privacy-first LLM observability |
-| [video-ai](https://github.com/RoyNativ-AI/video-ai) | AI video generation with Remotion & Claude |
-| [pii-guard](https://github.com/RoyNativ-AI/pii-guard) | PII detection and anonymization |
-| [hide-my-email](https://github.com/RoyNativ-AI/hide-my-email) | Apple-style email aliases for Gmail |
-
-### Let's Talk
-
-Need help building AI infrastructure for your organization?
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/roynativ)
+[Talk to me on LinkedIn](https://linkedin.com/in/roynativ)
