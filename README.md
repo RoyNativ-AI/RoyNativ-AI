@@ -12,15 +12,15 @@
 
 <br>
 
-#### Also building
+#### At work
+
+I am an architect at a global privacy and security company. I built a private AI platform there that runs inside secure enclaves, so conversations stay encrypted and not even the company can read them. I also built internal systems that have saved tens of millions of dollars.
+
+#### My products
 
 **[Agentim AI](https://agentim.ai)** &nbsp; AI agents for WhatsApp and websites, no code needed<br>
-**[Viewbot](https://viewbot.dev)** &nbsp; One inbox for every customer conversation<br>
-**[KeyWatch](https://roynativ-ai.github.io/keywatch/)** &nbsp; A live tracker of exposed API keys
-
-#### What I work on
-
-Multi-agent systems, retrieval, fine-tuning, and confidential computing for companies whose data cannot leave their environment.
+**[iHere](https://ihere.world)** &nbsp; Maps stop at the address, iHere goes to the door<br>
+**[story2](https://story2.me)** &nbsp; Personalized picture books starring your child
 
 <br>
 
