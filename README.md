@@ -38,12 +38,19 @@ I have trained models at every level: from scratch, fine tuning and post-trainin
 
 ### My products
 
+#### iPhone apps
+
+<p>
+<a href="https://apps.apple.com/app/fix-me-ai-keyboard/id6782489166"><img src="animations/fixme.gif" alt="fix-me. AI keyboard for iPhone. He go to work becomes He went to work." width="418"></a>
+<a href="https://apps.apple.com/app/nima-voice-social-network/id6841421823"><img src="animations/nima.gif" alt="Nima. Voice social network for iPhone. A voice clip is written in three languages." width="418"></a>
+</p>
+
+#### Web apps
+
 <p>
 <a href="https://agentim.ai"><img src="animations/agentim.gif" alt="Agentim AI. AI agents for WhatsApp. A customer asks at 2:14 AM and gets an answer right away." width="418"></a>
 <a href="https://ihere.world"><img src="animations/ihere.gif" alt="iHere. Directions to the exact door. The map stops at the street, and the line goes on to door 4B." width="418"></a>
 <a href="https://story2.me"><img src="animations/story2.gif" alt="story2. Picture books starring your child. A photo becomes the hero of an open book." width="418"></a>
-<a href="https://apps.apple.com/app/fix-me-ai-keyboard/id6782489166"><img src="animations/fixme.gif" alt="fix-me. AI keyboard for iPhone. He go to work becomes He went to work." width="418"></a>
-<a href="https://apps.apple.com/app/nima-voice-social-network/id6841421823"><img src="animations/nima.gif" alt="Nima. Voice social network for iPhone. A voice clip is written in three languages." width="418"></a>
 <a href="https://canonn.ai"><img src="animations/canonn.gif" alt="Canonn. Answers from your documents. The answer is found in the document, not guessed from memory." width="418"></a>
 </p>
 
