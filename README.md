@@ -10,7 +10,7 @@ I own a product end to end: what it costs and what it brings in, the research, t
 
 ### Built at work
 
-I am an architect at a global privacy and security company. Together, the four systems I built there save an estimated $30 to 50 million a year.
+I am an independent AI architect, working inside a global privacy and security company. Together, the four systems I built there save an estimated $30 to 50 million a year.
 
 <img src="animations/saved.gif" alt="30 to 50 million dollars, the estimated savings every year from four systems." width="100%">
 
