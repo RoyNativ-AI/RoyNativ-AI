@@ -42,6 +42,8 @@ I have trained models at every level: from scratch, fine tuning and post-trainin
 
 ### My products
 
+**iHere, game2.ai and story2 run themselves.** AI agents manage them: they find what to improve, write the code and open the pull requests. I am involved in about 5 to 10% of the work.
+
 #### iPhone apps
 
 <p>
