@@ -31,10 +31,12 @@ I am an independent AI architect, working inside a global privacy and security c
 
 <p>
 <img src="animations/training.gif" alt="Model training. The error falls at every stage: training from scratch, fine tuning and post-training." width="410">&nbsp;&nbsp;&nbsp;
-<img src="animations/privacy.gif" alt="PII and the EU AI Act. A name and a phone number are covered, then risk, records and oversight are checked." width="410">
+<img src="animations/privacy.gif" alt="PII and the EU AI Act. A name and a phone number are covered, then risk, records and oversight are checked." width="410">&nbsp;
+<img src="animations/security.gif" alt="AI security and enclaves. Data opens only inside an enclave. The cloud, the admin and the logs are turned away." width="410">&nbsp;&nbsp;&nbsp;
+<img src="animations/pipeline.gif" alt="Agent pipelines. One agent plans, one works and one checks. The check sends the work back once, and then it is ready." width="410">
 </p>
 
-I have trained models at every level: from scratch, fine tuning and post-training. I also specialize in keeping personal data (PII) out of AI systems, and in building them for the EU AI Act.
+I have trained models at every level: from scratch, fine tuning and post-training. I keep personal data (PII) out of AI systems, build them for the EU AI Act, and secure the data around them with enclaves. I also build pipelines of AI agents that plan, work and check each other.
 
 <br>
 
