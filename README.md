@@ -4,13 +4,15 @@
 
 ### I take products from the business case to production, fast
 
-The AI systems I built at work save tens of millions of dollars a year. I own a product end to end: what it costs and what it brings in, the research, the build and the launch. I work by outcome, not by the hour.
+I own a product end to end: what it costs and what it brings in, the research, the build and the launch. I work by outcome, not by the hour.
 
 <br>
 
 ### Built at work
 
-I am an architect at a global privacy and security company. These are four systems I built there.
+I am an architect at a global privacy and security company. Together, the four systems I built there save an estimated $30 to 50 million a year.
+
+<img src="animations/saved.gif" alt="30 to 50 million dollars, the estimated savings every year from four systems." width="100%">
 
 <p>
 <img src="animations/tickets.gif" alt="Ticket classification. Support tickets are sorted by subject: billing, setup and refunds." width="418">
@@ -20,6 +22,17 @@ I am an architect at a global privacy and security company. These are four syste
 </p>
 
 **Support agents** started inside the company and is now offered to other businesses. **Private AI** runs on GPU enclaves, not only on CPU ones, so not even the company can read a conversation.
+
+<br>
+
+### My specialties
+
+<p>
+<img src="animations/training.gif" alt="Model training. The error falls at every stage: training from scratch, fine tuning and post-training." width="418">
+<img src="animations/privacy.gif" alt="PII and the EU AI Act. A name and a phone number are covered, then risk, records and oversight are checked." width="418">
+</p>
+
+I have trained models at every level: from scratch, fine tuning and post-training. I also specialize in keeping personal data (PII) out of AI systems, and in building them for the EU AI Act.
 
 <br>
 
