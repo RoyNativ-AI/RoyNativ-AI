@@ -2,7 +2,24 @@
 
 <br>
 
-I am an architect at a global privacy and security company. I built a private AI platform there that runs inside secure enclaves, so conversations stay encrypted and not even the company can read them. I also built internal systems that have saved tens of millions of dollars.
+### I take products from the business case to production, fast
+
+The AI systems I built at work save tens of millions of dollars a year. I own a product end to end: what it costs and what it brings in, the research, the build and the launch. I work by outcome, not by the hour.
+
+<br>
+
+### Built at work
+
+I am an architect at a global privacy and security company. These are four systems I built there.
+
+<p>
+<img src="animations/tickets.gif" alt="Ticket classification. Support tickets are sorted by subject: billing, setup and refunds." width="418">
+<img src="animations/agents.gif" alt="Support agents. Several AI agents work together to understand a question, check the bill and refund it. The system is now offered to other companies too." width="418">
+<img src="animations/enclave.gif" alt="Private AI. A message leaves the phone encrypted, and is opened only inside a GPU enclave. It has an SDK and an iOS app." width="418">
+<img src="animations/review.gif" alt="Security review. A risky line of code is found and fixed before it ships." width="418">
+</p>
+
+**Support agents** started inside the company and is now offered to other businesses. **Private AI** runs on GPU enclaves, not only on CPU ones, so not even the company can read a conversation.
 
 <br>
 
