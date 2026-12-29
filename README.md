@@ -61,4 +61,14 @@ I have trained models at every level: from scratch, fine tuning and post-trainin
 
 <br>
 
+<a href="https://github.com/RoyNativ-AI/Web-Scraper"><img src="https://raw.githubusercontent.com/RoyNativ-AI/Web-Scraper/main/docs/scraper.gif" alt="Web Scraper: three busy pages are read, and only the name and the price are kept. The email address is replaced with a mark." width="100%"></a>
+
+**[Web Scraper](https://github.com/RoyNativ-AI/Web-Scraper)** turns a website into clean text for AI. It takes only the parts you choose, removes emails, phones and other personal details, and respects sites that say no.
+
+```
+uvx --from git+https://github.com/RoyNativ-AI/Web-Scraper web-scraper https://docs.example.com
+```
+
+<br>
+
 [Talk to me on LinkedIn](https://linkedin.com/in/roynativ)
