@@ -50,6 +50,11 @@ I have trained models at every level: from scratch, fine tuning and post-trainin
 <p>
 <a href="https://agentim.ai"><img src="animations/agentim.gif" alt="Agentim AI. AI agents for WhatsApp. A customer asks at 2:14 AM and gets an answer right away." width="418"></a>
 <a href="https://ihere.world"><img src="animations/ihere.gif" alt="iHere. Directions to the exact door. The map stops at the street, and the line goes on to door 4B." width="418"></a>
+</p>
+
+<a href="https://game2.ai"><img src="animations/game2.gif" alt="game2.ai. Describe a game, then play it. The sentence A fox jumps over lava turns into a level, and the fox jumps over the lava." width="100%"></a>
+
+<p>
 <a href="https://story2.me"><img src="animations/story2.gif" alt="story2. Picture books starring your child. A photo becomes the hero of an open book." width="418"></a>
 <a href="https://canonn.ai"><img src="animations/canonn.gif" alt="Canonn. Answers from your documents. The answer is found in the document, not guessed from memory." width="418"></a>
 </p>
