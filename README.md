@@ -68,7 +68,7 @@ I have trained models at every level: from scratch, fine tuning and post-trainin
 
 <a href="https://github.com/RoyNativ-AI/unshout"><img src="https://raw.githubusercontent.com/RoyNativ-AI/unshout/main/docs/before-after.gif" alt="Unshout: three screens before and after. The crowded screens become calm and simple." width="100%"></a>
 
-**[Unshout](https://github.com/RoyNativ-AI/unshout)** teaches your coding agent to build interfaces that look designed, not generated: 66 rules, ready parts, and a checker that opens the page in a real browser.
+**[Unshout](https://github.com/RoyNativ-AI/unshout)** teaches your coding agent to build interfaces that look designed, not generated: 68 rules, ready parts, and a checker that opens the page in a real browser.
 
 ```
 /plugin install unshout --marketplace RoyNativ-AI/unshout
