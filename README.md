@@ -19,9 +19,9 @@ I am an architect at a global privacy and security company. I built a private AI
 #### My products
 
 **[Agentim AI](https://agentim.ai)** &nbsp; AI agents for WhatsApp and websites, no code needed<br>
-**[Canonn](https://canonn.ai)** &nbsp; An AI model that answers from your documents, not from memory<br>
 **[iHere](https://ihere.world)** &nbsp; Maps stop at the address, iHere goes to the door<br>
-**[story2](https://story2.me)** &nbsp; Personalized picture books starring your child
+**[story2](https://story2.me)** &nbsp; Personalized picture books starring your child<br>
+**[Canonn](https://canonn.ai)** &nbsp; An AI model that answers from your documents, not from memory
 
 <br>
 
